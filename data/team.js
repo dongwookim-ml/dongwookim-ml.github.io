@@ -22,7 +22,7 @@
 const TEAM_DATA = {
   'PhD & Combined Students': [
     {
-      name: 'Moonjeong Park',
+      name: 'MoonJeong Park',
       dept: 'GSAI',
       research: 'Graph Neural Networks, Dynamical Systems',
       photo: 'https://raw.githubusercontent.com/ml-postech/ml-postech.github.io/master/img/mjpark_profile.jpeg',

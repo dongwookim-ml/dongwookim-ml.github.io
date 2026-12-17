@@ -148,7 +148,7 @@ const NEWS_DATA = [
   {
     date: 'Jan 2025',
     emoji: '🎉',
-    text: 'Moonjeong wins BK21 Best Paper Award at POSTECH GSAI'
+    text: 'MoonJeong wins BK21 Best Paper Award at POSTECH GSAI'
   },
   {
     date: 'Jan 2025',
