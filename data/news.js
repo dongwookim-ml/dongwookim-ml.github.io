@@ -21,6 +21,11 @@
 
 const NEWS_DATA = [
   {
+    date: 'Dec 2026',
+    emoji: '🇺🇸',
+    text: 'Two papers on influence functions accepted to ICLR 2027'
+  },
+  {
     date: 'Oct 2026',
     emoji: '🏆',
     text: 'In-Place Feedback paper wins the Outstanding Paper Award at EMNLP 2026'
